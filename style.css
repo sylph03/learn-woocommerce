@@ -1,0 +1,901 @@
+/*
+Theme Name: Blank WooCommerce
+Description: Theme trắng cho WooCommerce với Store API
+Version: 1.0
+Author: DTD
+Text Domain: blank-woocommerce
+*/
+
+:root {
+	--root-font-size: 1vw;
+}
+
+* {
+	box-sizing: border-box;
+	-webkit-tap-highlight-color: transparent; /* Ẩn hiệu ứng trên trình duyệt WebKit (Chrome, Safari) */
+	-webkit-touch-callout: none; /* Vô hiệu menu chọn văn bản trên iOS */
+	font-family: "Manrope", sans-serif;
+}
+
+html {
+	font-size: var(--root-font-size);
+}
+
+@media screen and (max-width: 639.98px) {
+	:root {
+		--root-font-size: 4.267vw;
+	}
+}
+
+@media screen and (min-width: 1920px) {
+	:root {
+		--root-font-size: 17px;
+	}
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Manrope", sans-serif;
+}
+
+section {
+	position: relative;
+}
+a {
+	text-decoration: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+/* ------------------------------ */
+
+custom-dropdown:not(:defined),
+custom-drawer:not(:defined) {
+    visibility: hidden;
+}
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+
+/* Document
+   ========================================================================== */
+
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+
+html {
+    line-height: 1.15; /* 1 */
+    -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+
+/**
+ * Remove the margin in all browsers.
+ */
+
+body {
+    margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+
+main {
+    display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+
+h1 {
+    font-size: 2em;
+    margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+
+hr {
+    box-sizing: content-box; /* 1 */
+    height: 0; /* 1 */
+    overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+
+pre {
+    font-family: monospace, monospace; /* 1 */
+    font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+
+a {
+    background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+
+abbr[title] {
+    border-bottom: none; /* 1 */
+    text-decoration: underline; /* 2 */
+    text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+
+b,
+strong {
+    font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+
+code,
+kbd,
+samp {
+    font-family: monospace, monospace; /* 1 */
+    font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+
+small {
+    font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+
+img {
+    border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: inherit; /* 1 */
+    font-size: 100%; /* 1 */
+    line-height: 1.15; /* 1 */
+    margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+
+button,
+input {
+    /* 1 */
+    overflow: visible;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+
+button,
+select {
+    /* 1 */
+    text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+    -webkit-appearance: button;
+}
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+    border-style: none;
+    padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+    outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+
+fieldset {
+    padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+
+legend {
+    box-sizing: border-box; /* 1 */
+    color: inherit; /* 2 */
+    display: table; /* 1 */
+    max-width: 100%; /* 1 */
+    padding: 0; /* 3 */
+    white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+
+progress {
+    vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+
+textarea {
+    overflow: auto;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+body {
+    line-height: 1;
+}
+ol,
+ul {
+    list-style: none;
+}
+blockquote,
+q {
+    quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: "";
+    content: none;
+}
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+
+[type="checkbox"],
+[type="radio"] {
+    box-sizing: border-box; /* 1 */
+    padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+    height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+
+[type="search"] {
+    -webkit-appearance: textfield; /* 1 */
+    outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+
+[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+
+::-webkit-file-upload-button {
+    -webkit-appearance: button; /* 1 */
+    font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+
+details {
+    display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+
+summary {
+    display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+
+/**
+ * Add the correct display in IE 10+.
+ */
+
+template {
+    display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+
+[hidden] {
+    display: none;
+}
+
+::-webkit-datetime-edit-fields-wrapper,
+::-webkit-datetime-edit-text,
+::-webkit-datetime-edit-minute,
+::-webkit-datetime-edit-hour-field,
+::-webkit-datetime-edit-day-field,
+::-webkit-datetime-edit-month-field,
+::-webkit-datetime-edit-year-field {
+    padding: 0;
+}
+
+::-webkit-inner-spin-button {
+    height: auto;
+}
+
+[type="search"] {
+    -webkit-appearance: textfield;
+    outline-offset: -2px;
+}
+
+/* rtl:raw:
+[type="tel"],
+[type="url"],
+[type="email"],
+[type="number"] {
+  direction: ltr;
+}
+*/
+::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+::-webkit-file-upload-button {
+    font: inherit;
+    -webkit-appearance: button;
+}
+
+::file-selector-button {
+    font: inherit;
+    -webkit-appearance: button;
+}
+
+output {
+    display: inline-block;
+}
+
+iframe {
+    border: 0;
+}
+
+summary {
+    display: list-item;
+    cursor: pointer;
+}
+
+progress {
+    vertical-align: baseline;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ===============================
+   IMAGE & ALIGNMENTS
+=============================== */
+[class^="wp-image"],
+.wp-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.size-full {
+    width: 100%;
+    height: auto;
+}
+
+.size-large,
+.size-medium,
+.size-thumbnail {
+    max-width: 100%;
+    height: auto;
+}
+
+.alignleft {
+    float: left;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+
+.alignright {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+.aligncenter {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wp-caption {
+    max-width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.wp-caption img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.wp-caption-text {
+    font-size: 14px;
+    color: #666;
+}
+
+/* ===============================
+   TYPOGRAPHY (BLOCK EDITOR)
+=============================== */
+.wp-block-editor h1 {
+    font-size: 2.34rem;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 1.2em 0 0.6em;
+}
+
+.wp-block-editor h2 {
+    font-size: 1.875rem;
+    line-height: 1.3;
+    font-weight: 600;
+    margin: 1.1em 0 0.55em;
+}
+
+.wp-block-editor h3 {
+    font-size: 1.5rem;
+    line-height: 1.35;
+    font-weight: 600;
+    margin: 1em 0 0.5em;
+}
+
+.wp-block-editor h4 {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: 600;
+    margin: 0.9em 0 0.45em;
+}
+
+.wp-block-editor h5 {
+    font-size: 0.96rem;
+    line-height: 1.45;
+    font-weight: 600;
+    margin: 0.8em 0 0.4em;
+}
+
+.wp-block-editor h6 {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    font-weight: 600;
+    margin: 0.8em 0 0.4em;
+    text-transform: uppercase;
+}
+
+/* ===============================
+   TEXT ELEMENTS
+=============================== */
+.wp-block-editor p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1em;
+    color: #222;
+}
+
+.wp-block-editor a {
+    color: var(--color-primary, #0073aa);
+    transition: color 0.2s ease;
+}
+.wp-block-editor a:hover {
+    color: var(--color-primary-hover, #005f8a);
+    text-decoration: underline;
+}
+
+.wp-block-editor strong,
+.wp-block-editor b {
+    font-weight: 600;
+}
+.wp-block-editor em,
+.wp-block-editor i {
+    font-style: italic;
+}
+
+.wp-block-editor small {
+    font-size: 0.875rem;
+    color: #555;
+}
+
+/* ===============================
+   LISTS
+=============================== */
+.wp-block-editor ul,
+.wp-block-editor ol {
+    margin: 1em 0 1em 1.5em;
+    line-height: 1.7;
+}
+
+.wp-block-editor ul li,
+.wp-block-editor ol li {
+    margin-bottom: 0.4em;
+}
+
+.wp-block-editor ul ul,
+.wp-block-editor ol ol {
+    margin-top: 0.4em;
+}
+
+/* ===============================
+   BLOCKQUOTE
+=============================== */
+.wp-block-editor blockquote {
+    margin: 1.5em 0;
+    padding: 1em 1.5em;
+    border-left: 4px solid var(--color-primary, #0073aa);
+    background: #f9f9f9;
+    font-style: italic;
+    color: #444;
+}
+
+/* ===============================
+   TABLES
+=============================== */
+.wp-block-editor table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    font-size: 1rem;
+}
+
+.wp-block-editor th,
+.wp-block-editor td {
+    border: 1px solid #ddd;
+    padding: 0.75em;
+    text-align: left;
+}
+
+.wp-block-editor th {
+    background: #f2f2f2;
+    font-weight: 600;
+}
+
+.wp-block-editor tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* ===============================
+   FORMS
+=============================== */
+.wp-block-editor input[type="text"],
+.wp-block-editor input[type="email"],
+.wp-block-editor input[type="url"],
+.wp-block-editor input[type="password"],
+.wp-block-editor textarea,
+.wp-block-editor select {
+    width: 100%;
+    padding: 0.65em 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    line-height: 1.4;
+    transition: border-color 0.2s ease;
+}
+
+.wp-block-editor input:focus,
+.wp-block-editor textarea:focus,
+.wp-block-editor select:focus {
+    border-color: var(--color-primary, #0073aa);
+    outline: none;
+}
+
+.wp-block-editor button,
+.wp-block-editor input[type="submit"],
+.wp-block-editor input[type="button"] {
+    display: inline-block;
+    background: var(--color-primary, #0073aa);
+    color: #fff;
+    padding: 0.65em 1.2em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+}
+
+.wp-block-editor button:hover,
+.wp-block-editor input[type="submit"]:hover,
+.wp-block-editor input[type="button"]:hover {
+    background: var(--color-primary-hover, #005f8a);
+}
+
+@media (max-width: 639.98px) {
+    .alignleft,
+    .alignright {
+        float: none;
+        display: block;
+        margin: 0.75rem auto;
+        text-align: center;
+    }
+    [class*="wp-image"] {
+        max-width: 100%;
+        height: auto;
+    }
+    [class*="wp-image"]:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+    .wp-block-editor h1 {
+        font-size: 2rem;
+    }
+    .wp-block-editor h2 {
+        font-size: 1.6rem;
+    }
+    .wp-block-editor h3 {
+        font-size: 1.35rem;
+    }
+    .wp-block-editor h4 {
+        font-size: 1.1rem;
+    }
+    .wp-block-editor h5 {
+        font-size: 0.9rem;
+    }
+}
